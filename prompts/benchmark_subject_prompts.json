@@ -1,0 +1,30 @@
+[
+  {
+    "name": "geospatial_risk_summary",
+    "category": "subject_geospatial",
+    "difficulty": 0.8,
+    "tags": ["geospatial", "risk"],
+    "prompt": "Explain how an edge device could score geospatial risk for a 90m grid cell using local telemetry and a small model."
+  },
+  {
+    "name": "telemetry_anomaly_detection",
+    "category": "subject_telemetry",
+    "difficulty": 0.7,
+    "tags": ["telemetry", "anomaly-detection"],
+    "prompt": "Give a concise explanation of how edge inference can be used to detect anomalies in streaming telemetry data before sending all data upstream."
+  },
+  {
+    "name": "agriculture_edge_ai",
+    "category": "subject_agriculture",
+    "difficulty": 0.7,
+    "tags": ["agriculture", "edge-ai"],
+    "prompt": "Describe three useful edge AI workloads for a small farm with cameras, environmental sensors, and spotty internet."
+  },
+  {
+    "name": "homelab_inference_node",
+    "category": "subject_homelab",
+    "difficulty": 0.6,
+    "tags": ["homelab", "infra"],
+    "prompt": "Explain what role a Raspberry Pi with an AI accelerator could play in a homelab network with Home Assistant, Grafana, and local APIs."
+  }
+]

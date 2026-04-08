@@ -1,0 +1,30 @@
+[
+  {
+    "name": "sanity_short",
+    "category": "general",
+    "difficulty": 0.2,
+    "tags": ["sanity", "short"],
+    "prompt": "Say hello in one sentence."
+  },
+  {
+    "name": "edge_summary",
+    "category": "general",
+    "difficulty": 0.5,
+    "tags": ["summary", "edge-ai"],
+    "prompt": "Summarize edge AI inference on a Raspberry Pi in 4 bullet points."
+  },
+  {
+    "name": "network_reasoning",
+    "category": "reasoning",
+    "difficulty": 0.7,
+    "tags": ["networking", "infra"],
+    "prompt": "Explain why a static IP is useful for an edge inference node on a local network."
+  },
+  {
+    "name": "task_routing",
+    "category": "reasoning",
+    "difficulty": 0.8,
+    "tags": ["routing", "models"],
+    "prompt": "A system has several small local models with different strengths. Explain how you would route coding, summarization, and creative writing prompts to different models."
+  }
+]

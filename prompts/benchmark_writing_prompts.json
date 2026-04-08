@@ -1,0 +1,30 @@
+[
+  {
+    "name": "micro_story_rack_node",
+    "category": "writing",
+    "difficulty": 0.7,
+    "tags": ["story", "tech"],
+    "prompt": "Write a short atmospheric story about a tiny AI node waking up in a server rack for the first time."
+  },
+  {
+    "name": "technical_explainer_with_style",
+    "category": "writing",
+    "difficulty": 0.8,
+    "tags": ["writing", "explainer"],
+    "prompt": "Write a short technical explainer about PCIe on a Raspberry Pi using vivid language, headers, and bullet points."
+  },
+  {
+    "name": "product_pitch_edge_box",
+    "category": "writing",
+    "difficulty": 0.6,
+    "tags": ["pitch", "product"],
+    "prompt": "Write a one-page pitch for a compact edge inference appliance aimed at homelab users and small industrial deployments."
+  },
+  {
+    "name": "ops_postmortem_excerpt",
+    "category": "writing",
+    "difficulty": 0.8,
+    "tags": ["ops", "postmortem"],
+    "prompt": "Write a short postmortem excerpt about a failure caused by a bad Ethernet cable, using clear structure and professional tone."
+  }
+]

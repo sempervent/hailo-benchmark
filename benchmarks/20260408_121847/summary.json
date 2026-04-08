@@ -1,0 +1,32 @@
+{
+  "deepseek_r1_distill_qwen:1.5b": {
+    "avg_time": 17.07,
+    "min_time": 15.18,
+    "max_time": 30.12,
+    "avg_tps": 6.34
+  },
+  "llama3.2:3b": {
+    "avg_time": 31.44,
+    "min_time": 2.97,
+    "max_time": 37.14,
+    "avg_tps": 2.45
+  },
+  "qwen2.5-coder:1.5b": {
+    "avg_time": 10.99,
+    "min_time": 0.62,
+    "max_time": 13.99,
+    "avg_tps": 6.86
+  },
+  "qwen2.5-instruct:1.5b": {
+    "avg_time": 12.67,
+    "min_time": 1.74,
+    "max_time": 14.67,
+    "avg_tps": 6.45
+  },
+  "qwen2:1.5b": {
+    "avg_time": 10.52,
+    "min_time": 1.44,
+    "max_time": 13.51,
+    "avg_tps": 7.57
+  }
+}
