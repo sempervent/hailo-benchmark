@@ -11,14 +11,21 @@
     "category": "general",
     "difficulty": 0.5,
     "tags": ["summary", "edge-ai"],
-    "prompt": "Summarize edge AI inference on a Raspberry Pi in 4 bullet points."
+    "prompt": "Summarize edge AI inference on a Raspberry Pi in 4 bullet points.",
+    "scoring_hints": {
+      "min_words": 20,
+      "require_bullets": true
+    }
   },
   {
     "name": "network_reasoning",
     "category": "reasoning",
     "difficulty": 0.7,
     "tags": ["networking", "infra"],
-    "prompt": "Explain why a static IP is useful for an edge inference node on a local network."
+    "prompt": "Explain why a static IP is useful for an edge inference node on a local network.",
+    "scoring_hints": {
+      "min_words": 35
+    }
   },
   {
     "name": "task_routing",

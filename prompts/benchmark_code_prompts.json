@@ -1,0 +1,37 @@
+[
+  {
+    "name": "python_tcp_probe",
+    "category": "code",
+    "difficulty": 0.5,
+    "tags": ["python", "networking"],
+    "prompt": "Write a Python function that checks whether a host and TCP port are reachable within a timeout, and return True or False."
+  },
+  {
+    "name": "bash_ping_healthcheck",
+    "category": "code",
+    "difficulty": 0.5,
+    "tags": ["bash", "healthcheck"],
+    "prompt": "Write a small bash script that pings a host 3 times and exits with code 0 on success and 1 on failure."
+  },
+  {
+    "name": "fastapi_health_endpoint",
+    "category": "code",
+    "difficulty": 0.7,
+    "tags": ["python", "fastapi"],
+    "prompt": "Write a minimal FastAPI app with a GET /health endpoint that returns JSON with fields status and service."
+  },
+  {
+    "name": "networkmanager_static_ip",
+    "category": "code",
+    "difficulty": 0.8,
+    "tags": ["linux", "networkmanager"],
+    "prompt": "Generate shell commands using nmcli to configure a static IP of 172.16.0.33/12 on eth0 with gateway 172.16.0.1 and DNS 172.16.0.1 plus 1.1.1.1."
+  },
+  {
+    "name": "json_parser_utility",
+    "category": "code",
+    "difficulty": 0.6,
+    "tags": ["python", "json"],
+    "prompt": "Write a Python function that accepts a JSON string, validates it, and returns a dict or raises a ValueError with a useful message."
+  }
+]
